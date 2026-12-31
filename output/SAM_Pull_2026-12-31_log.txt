@@ -1,0 +1,35 @@
+[2026-12-31 17:59:28Z] Denamita SAM.gov daily fetch starting (cloud variant)
+[2026-12-31 17:59:28Z] Repo root: /home/runner/work/denamita-sam-daily-pulls/denamita-sam-daily-pulls
+[2026-12-31 17:59:28Z] Output directory: /home/runner/work/denamita-sam-daily-pulls/denamita-sam-daily-pulls/output
+[2026-12-31 17:59:28Z] API key loaded from environment (length: 40)
+[2026-12-31 17:59:28Z] Date window: 12/01/2026 to 12/31/2026 (30-day lookback)
+[2026-12-31 17:59:28Z] --- Fetching NAICS 561210 ---
+[2026-12-31 17:59:30Z]   NAICS 561210 ptype o page 1: 24 fetched, 21 kept after set-aside filter
+[2026-12-31 17:59:31Z]   NAICS 561210 ptype k page 1: 9 fetched, 4 kept after set-aside filter
+[2026-12-31 17:59:32Z]   NAICS 561210 ptype p page 1: 10 fetched, 5 kept after set-aside filter
+[2026-12-31 17:59:33Z]   NAICS 561210 ptype r page 1: 11 fetched, 9 kept after set-aside filter
+[2026-12-31 17:59:34Z]   NAICS 561210 ptype s page 1: 4 fetched, 4 kept after set-aside filter
+[2026-12-31 17:59:34Z] --- Fetching NAICS 561720 ---
+[2026-12-31 17:59:35Z]   NAICS 561720 ptype o page 1: 21 fetched, 20 kept after set-aside filter
+[2026-12-31 17:59:37Z]   NAICS 561720 ptype k page 1: 20 fetched, 18 kept after set-aside filter
+[2026-12-31 17:59:38Z]   NAICS 561720 ptype p page 1: 8 fetched, 8 kept after set-aside filter
+[2026-12-31 17:59:38Z]   NAICS 561720 ptype r page 1: 6 fetched, 5 kept after set-aside filter
+[2026-12-31 17:59:59Z]   NAICS 561720 ptype s page 1: 1 fetched, 1 kept after set-aside filter
+[2026-12-31 17:59:59Z] --- Fetching NAICS 541513 ---
+[2026-12-31 18:00:00Z]   NAICS 541513 ptype o page 1: 1 fetched, 1 kept after set-aside filter
+[2026-12-31 18:00:02Z]   NAICS 541513 ptype r page 1: 1 fetched, 1 kept after set-aside filter
+[2026-12-31 18:00:03Z]   NAICS 541513 ptype s page 1: 2 fetched, 1 kept after set-aside filter
+[2026-12-31 18:00:03Z] --- Fetching NAICS 541614 ---
+[2026-12-31 18:00:04Z]   NAICS 541614 ptype o page 1: 6 fetched, 3 kept after set-aside filter
+[2026-12-31 18:00:04Z]   NAICS 541614 ptype k page 1: 1 fetched, 0 kept after set-aside filter
+[2026-12-31 18:00:41Z]   NAICS 541614 ptype p page 1: 1 fetched, 0 kept after set-aside filter
+[2026-12-31 18:00:42Z]   NAICS 541614 ptype r page 1: 5 fetched, 4 kept after set-aside filter
+[2026-12-31 18:00:43Z]   NAICS 541614 ptype s page 1: 2 fetched, 2 kept after set-aside filter
+[2026-12-31 18:00:44Z] --- Fetching NAICS 484121 ---
+[2026-12-31 18:00:47Z]   NAICS 484121 ptype r page 1: 1 fetched, 1 kept after set-aside filter
+[2026-12-31 18:00:48Z] --- Fetching NAICS 484110 ---
+[2026-12-31 18:01:25Z]   NAICS 484110 ptype o page 1: 2 fetched, 2 kept after set-aside filter
+[2026-12-31 18:01:26Z]   NAICS 484110 ptype k page 1: 1 fetched, 1 kept after set-aside filter
+[2026-12-31 18:01:57Z]   NAICS 484110 ptype s page 1: 1 fetched, 1 kept after set-aside filter
+[2026-12-31 18:01:58Z] Wrote 112 records to /home/runner/work/denamita-sam-daily-pulls/denamita-sam-daily-pulls/output/SAM_Pull_2026-12-31.json
+[2026-12-31 18:01:58Z] Run complete. Duration: 149.7s. Errors: 0.
